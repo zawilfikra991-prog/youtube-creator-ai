@@ -1,10 +1,26 @@
 {
+  "id": "./",
   "name": "YouTube Creator AI 2.0",
   "short_name": "YT Creator AI",
-  "start_url": "./index.html",
+  "description": "Studio kreator YouTube untuk ide, naskah, Shorts, SEO, kalender, dan evaluasi.",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#0b1020",
   "theme_color": "#101426",
-  "description": "Studio kreator YouTube untuk ide, naskah, Shorts, SEO, kalender, dan evaluasi.",
-  "icons": []
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
