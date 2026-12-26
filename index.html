@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101426">
+<meta name="description" content="Studio kreator YouTube: ide, naskah, Shorts, SEO, thumbnail, kalender dan evaluasi.">
+<link rel="manifest" href="manifest.json">
+<title>YouTube Creator AI 2.0</title>
+<style>
+:root{--bg:#0b1020;--panel:#141c31;--panel2:#1b2742;--text:#f4f6ff;--muted:#aab4cc;--line:#2b3856;--accent:#8b7cff;--accent2:#35d6b0;--danger:#ff7188}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top right,#20234a 0,#0b1020 48%);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:11px 14px;background:var(--accent);color:white;font-weight:700}
+button.secondary{background:var(--panel2);border:1px solid var(--line)}button.ghost{background:transparent;border:1px solid var(--line);color:var(--text)}button.danger{background:#64283b}
+header{padding:22px 18px 16px;max-width:1100px;margin:auto}header .tag{color:var(--accent2);font-size:12px;font-weight:800;letter-spacing:1.5px}h1{font-size:clamp(25px,6vw,38px);line-height:1.1;margin:7px 0}header p{color:var(--muted);margin:8px 0 0}
+.app{max-width:1100px;margin:auto;padding:0 14px 100px;display:grid;grid-template-columns:220px 1fr;gap:16px}
+nav,.panel,.hero-card{background:rgba(20,28,49,.92);border:1px solid var(--line);border-radius:18px}
+nav{padding:10px;height:max-content;position:sticky;top:12px}nav button{display:flex;gap:10px;align-items:center;width:100%;text-align:left;margin:3px 0;background:transparent;color:var(--muted);font-weight:600}nav button.active,nav button:hover{background:var(--panel2);color:white}
+main{min-width:0}.hero-card{padding:18px;margin-bottom:14px;background:linear-gradient(120deg,#292653,#172b42)}.hero-card h2{margin:0 0 5px}.hero-card p{color:#d4d8ec;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}.stat{background:#ffffff12;padding:10px;border-radius:12px}.stat b{display:block;font-size:20px}
+.panel{padding:17px;margin-bottom:14px}.panel h2{margin:0 0 5px;font-size:20px}.muted{color:var(--muted)}.small{font-size:12px;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px;color:#dce3f7}
+input,select,textarea{width:100%;border:1px solid var(--line);background:#0d1528;color:var(--text);padding:12px;border-radius:11px;outline:none}
+textarea{min-height:105px;resize:vertical}input:focus,select:focus,textarea:focus{border-color:var(--accent)}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.output{white-space:pre-wrap;background:#0a1223;border:1px solid var(--line);padding:14px;border-radius:12px;min-height:110px;margin-top:12px;overflow-wrap:anywhere}
+.hidden{display:none!important}.item{border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:9px;background:#10192d}.item b{display:block}.item p{margin:5px 0;color:var(--muted)}
+.tabs{display:flex;gap:8px;overflow:auto;margin:10px 0}.tabs button{white-space:nowrap}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
+.mobilebar{display:none}
+@media(max-width:760px){.app{display:block;padding:0 11px 90px}nav{position:fixed;z-index:5;bottom:0;top:auto;left:0;right:0;border-radius:16px 16px 0 0;display:flex;overflow-x:auto;padding:6px;background:#111a2e}.app nav button{min-width:75px;width:auto;display:flex;flex-direction:column;gap:1px;font-size:10px;padding:7px 9px;margin:0}.app nav button span:first-child{font-size:18px}.grid2{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr)}header{padding:18px 15px 13px}.panel{padding:14px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="tag">CREATOR WORKSPACE · VERSION 2.0</div>
+ <h1>🎬 YouTube Creator AI</h1>
+ <p>Studio produksi konten dari ide sampai siap dipublikasikan.</p>
+</header>
+<div class="app">
+<nav id="nav">
+ <button class="active" data-page="home"><span>⌂</span><span>Beranda</span></button>
+ <button data-page="ideas"><span>💡</span><span>Ide</span></button>
+ <button data-page="script"><span>✍️</span><span>Naskah</span></button>
+ <button data-page="shorts"><span>⚡</span><span>Shorts</span></button>
+ <button data-page="package"><span>🖼️</span><span>SEO & Thumbnail</span></button>
+ <button data-page="calendar"><span>🗓️</span><span>Kalender</span></button>
+ <button data-page="audit"><span>📈</span><span>Evaluasi</span></button>
+ <button data-page="saved"><span>📁</span><span>Proyek</span></button>
+</nav>
+<main>
+<section id="home" class="page">
+ <div class="hero-card"><h2>Selamat datang, kreator! 👋</h2><p>Pilih alat produksi, isi detail konten, lalu buat prompt yang bisa kamu jalankan dengan ChatGPT.</p>
+ <div class="stats"><div class="stat"><b id="countProjects">0</b><span class="small">Proyek tersimpan</span></div><div class="stat"><b>8</b><span class="small">Ruang kerja</span></div><div class="stat"><b>24/7</b><span class="small">Siap digunakan</span></div></div></div>
+ <div class="panel"><h2>Mulai cepat</h2><p class="muted">Pilih jenis konten yang ingin kamu buat.</p>
+ <div class="grid2">
+ <button onclick="go('script')">✍️ Buat naskah video</button><button class="secondary" onclick="go('ideas')">💡 Cari ide konten</button>
+ <button class="secondary" onclick="go('shorts')">⚡ Buat YouTube Shorts</button><button class="secondary" onclick="go('package')">🖼️ Judul & thumbnail</button>
+ </div></div>
+ <div class="panel"><h2>Alur produksi yang disarankan</h2><p class="muted">1. Riset ide → 2. Tentukan sudut cerita → 3. Tulis naskah → 4. Siapkan visual dan suara → 5. Judul & thumbnail → 6. Publikasi → 7. Evaluasi.</p></div>
+ <div class="panel"><h2>Catatan penggunaan</h2><p class="muted">Aplikasi ini menyusun prompt dan menyimpan proyek di penyimpanan browser HP. Untuk hasil AI, salin prompt ke ChatGPT. Periksa fakta, hak cipta, musik, dan kebijakan YouTube sebelum mengunggah.</p></div>
+</section>
+
+<section id="ideas" class="page hidden">
+ <div class="panel"><h2>💡 Generator ide konten</h2><p class="muted">Buat daftar ide yang tidak generik dan sesuai target penonton.</p>
+ <div class="grid2"><div><label>Niche / tema channel</label><input id="ideaNiche" placeholder="Contoh: fakta unik, anime, ekonomi, sejarah"></div><div><label>Target penonton</label><input id="ideaAudience" placeholder="Contoh: remaja dan dewasa muda"></div><div><label>Jumlah ide</label><select id="ideaCount"><option>5</option><option selected>10</option><option>15</option><option>20</option></select></div><div><label>Format</label><select id="ideaFormat"><option>YouTube Shorts</option><option>Video panjang</option><option>Campuran Shorts dan video panjang</option></select></div></div>
+ <label>Gaya konten</label><select id="ideaStyle"><option>Menarik dan informatif</option><option>Misterius dan sinematik</option><option>Lucu dan menghibur</option><option>Akademis tetapi mudah dipahami</option><option>Storytelling emosional</option></select>
+ <div class="actions"><button onclick="makeIdeas()">Buat prompt ide</button></div><div id="ideasOut" class="output">Prompt ide akan muncul di sini.</div><div class="actions"><button class="secondary" onclick="copyOut('ideasOut')">Salin prompt</button><button class="ghost" onclick="saveOut('ideasOut','Generator ide')">Simpan proyek</button></div>
+ </div>
+</section>
+
+<section id="script" class="page hidden">
+ <div class="panel"><h2>✍️ Studio naskah video</h2><p class="muted">Untuk edukasi, cerita, sejarah, fakta unik, motivasi, hiburan, dan lainnya.</p>
+ <label>Topik video</label><input id="scriptTopic" placeholder="Contoh: Mengapa manusia bermimpi?">
+ <div class="grid2"><div><label>Jenis konten</label><select id="scriptType"><option>Edukasi</option><option>Anime / cerita fiksi</option><option>Misteri dan horor ringan</option><option>Fakta unik</option><option>Sejarah</option><option>Motivasi</option><option>Komedi</option><option>Ekonomi dan bisnis</option><option>Dokumenter</option><option>Lainnya</option></select></div><div><label>Format</label><select id="scriptFormat"><option>YouTube Shorts</option><option>Video panjang</option></select></div><div><label>Durasi target</label><select id="scriptDuration"><option>30 detik</option><option selected>60 detik</option><option>3 menit</option><option>5 menit</option><option>8-10 menit</option><option>15-20 menit</option></select></div><div><label>Gaya narator</label><select id="scriptVoice"><option>Natural, akrab, dan ekspresif</option><option>Misterius, tenang, dan sinematik</option><option>Semangat dan energik</option><option>Lucu dan santai</option><option>Serius seperti dokumenter</option><option>Hangat dan inspiratif</option></select></div></div>
+ <label>Target penonton</label><input id="scriptAudience" placeholder="Contoh: penonton umum usia 16-30 tahun">
+ <label>Pesan / sudut utama (opsional)</label><textarea id="scriptAngle" placeholder="Apa hal paling penting yang harus penonton dapatkan?"></textarea>
+ <div class="actions"><button onclick="makeScript()">Buat prompt naskah</button></div><div id="scriptOut" class="output">Prompt naskah akan muncul di sini.</div><div class="actions"><button class="secondary" onclick="copyOut('scriptOut')">Salin prompt</button><button class="ghost" onclick="saveOut('scriptOut','Naskah video')">Simpan proyek</button></div>
+ </div>
+</section>
+
+<section id="shorts" class="page hidden">
+ <div class="panel"><h2>⚡ YouTube Shorts Builder</h2><p class="muted">Fokus pada hook, ritme, visual, dan payoff yang memuaskan.</p>
+ <label>Ide / topik Shorts</label><input id="shortTopic" placeholder="Masukkan topik Shorts">
+ <div class="grid2"><div><label>Durasi</label><select id="shortDuration"><option>15 detik</option><option selected>30 detik</option><option>45 detik</option><option>60 detik</option></select></div><div><label>Gaya</label><select id="shortStyle"><option>Storytelling cepat</option><option>Fakta mengejutkan yang terverifikasi</option><option>Komedi singkat</option><option>Motivasi</option><option>Misteri</option><option>Tutorial praktis</option></select></div></div>
+ <label>CTA</label><input id="shortCTA" value="Follow untuk video berikutnya">
+ <div class="actions"><button onclick="makeShort()">Buat struktur Shorts</button></div><div id="shortOut" class="output">Prompt Shorts akan muncul di sini.</div><div class="actions"><button class="secondary" onclick="copyOut('shortOut')">Salin prompt</button><button class="ghost" onclick="saveOut('shortOut','YouTube Shorts')">Simpan proyek</button></div>
+ </div>
+</section>
+
+<section id="package" class="page hidden">
+ <div class="panel"><h2>🖼️ SEO, judul & thumbnail</h2><p class="muted">Buat paket publikasi yang menarik tanpa menipu isi video.</p>
+ <label>Topik / isi video</label><textarea id="packTopic" placeholder="Jelaskan isi video dalam 2-4 kalimat"></textarea>
+ <div class="grid2"><div><label>Kata kunci utama</label><input id="packKeyword" placeholder="Contoh: fakta luar angkasa"></div><div><label>Gaya thumbnail</label><select id="packThumb"><option>Kontras tinggi dan sederhana</option><option>Sinematik dan misterius</option><option>Ceria dan penuh warna</option><option>Minimalis dan profesional</option></select></div></div>
+ <div class="actions"><button onclick="makePackage()">Buat paket publikasi</button></div><div id="packageOut" class="output">Prompt publikasi akan muncul di sini.</div><div class="actions"><button class="secondary" onclick="copyOut('packageOut')">Salin prompt</button><button class="ghost" onclick="saveOut('packageOut','Paket publikasi')">Simpan proyek</button></div>
+ </div>
+</section>
+
+<section id="calendar" class="page hidden">
+ <div class="panel"><h2>🗓️ Kalender konten 4 minggu</h2><p class="muted">Rencanakan jadwal yang realistis dan konsisten.</p>
+ <label>Niche channel</label><input id="calNiche" placeholder="Contoh: edukasi dan fakta unik">
+ <div class="grid2"><div><label>Upload per minggu</label><select id="calFrequency"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>7</option></select></div><div><label>Prioritas</label><select id="calGoal"><option>Membangun penonton setia</option><option>Menguji berbagai topik</option><option>Meningkatkan kualitas storytelling</option><option>Meningkatkan pencarian YouTube</option></select></div></div>
+ <div class="actions"><button onclick="makeCalendar()">Buat kalender</button></div><div id="calendarOut" class="output">Prompt kalender akan muncul di sini.</div><div class="actions"><button class="secondary" onclick="copyOut('calendarOut')">Salin prompt</button><button class="ghost" onclick="saveOut('calendarOut','Kalender konten')">Simpan proyek</button></div>
+ </div>
+</section>
+
+<section id="audit" class="page hidden">
+ <div class="panel"><h2>📈 Evaluasi naskah & retensi</h2><p class="muted">Tempel naskah atau ringkasan untuk meminta audit dari ChatGPT.</p>
+ <label>Naskah / ringkasan video</label><textarea id="auditText" style="min-height:180px" placeholder="Tempel naskah di sini..."></textarea>
+ <label>Tujuan evaluasi</label><select id="auditGoal"><option>Memperkuat 3 detik pertama</option><option>Mengurangi bagian membosankan</option><option>Memperjelas alur dan transisi</option><option>Meningkatkan storytelling keseluruhan</option><option>Semua aspek</option></select>
+ <div class="actions"><button onclick="makeAudit()">Buat prompt evaluasi</button></div><div id="auditOut" class="output">Prompt evaluasi akan muncul di sini.</div><div class="actions"><button class="secondary" onclick="copyOut('auditOut')">Salin prompt</button><button class="ghost" onclick="saveOut('auditOut','Evaluasi retensi')">Simpan proyek</button></div>
+ </div>
+</section>
+
+<section id="saved" class="page hidden">
+ <div class="panel"><h2>📁 Proyek tersimpan</h2><p class="muted">Data disimpan di browser perangkat ini. Ekspor cadangan secara berkala.</p>
+ <div class="actions"><button onclick="exportProjects()">Ekspor cadangan JSON</button><button class="secondary" onclick="document.getElementById('importFile').click()">Impor cadangan</button><input id="importFile" type="file" accept="application/json" class="hidden" onchange="importProjects(event)"></div>
+ <div id="projectList"></div>
+ </div>
+</section>
+<footer>YouTube Creator AI 2.0 · Alat bantu kreator · Bukan layanan resmi YouTube</footer>
+</main>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const val=id=>($(id)?.value||"").trim();
+function go(page){document.querySelectorAll('.page').forEach(x=>x.classList.add('hidden'));$(page).classList.remove('hidden');document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));if(page==='saved')renderProjects();window.scrollTo(0,0)}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.page)));
+function put(id,text){$(id).textContent=text}
+function copyOut(id){const t=$(id).textContent;if(!t||t.startsWith('Prompt ')){alert('Buat prompt terlebih dahulu.');return}navigator.clipboard?.writeText(t).then(()=>alert('Prompt berhasil disalin.')).catch(()=>alert('Browser tidak mengizinkan salin otomatis. Tekan lama teks lalu pilih Salin.'))}
+function makeIdeas(){let n=val('ideaNiche')||'konten campuran',a=val('ideaAudience')||'penonton umum',c=val('ideaCount'),f=val('ideaFormat'),s=val('ideaStyle');put('ideasOut',`Bertindak sebagai strategist YouTube. Buat ${c} ide konten yang orisinal untuk niche "${n}", target penonton "${a}", format ${f}, gaya "${s}".\\n\\nUntuk setiap ide, berikan: (1) judul kerja yang menarik dan jujur, (2) premis satu kalimat, (3) hook 1-3 detik, (4) alasan penonton ingin lanjut, (5) payoff/manfaat, (6) kebutuhan visual yang realistis dibuat dengan HP, (7) tingkat kesulitan. Kelompokkan ide berdasarkan potensi seri. Jangan menjanjikan viral, jangan meniru kreator lain, dan tandai fakta yang perlu diverifikasi.`)}
+function makeScript(){let t=val('scriptTopic'),type=val('scriptType'),fmt=val('scriptFormat'),d=val('scriptDuration'),v=val('scriptVoice'),a=val('scriptAudience')||'penonton umum',angle=val('scriptAngle')||'pilih sudut paling bermanfaat dan menarik';if(!t){alert('Isi topik video terlebih dahulu.');return}put('scriptOut',`Bertindak sebagai penulis naskah YouTube profesional. Buat naskah berbahasa Indonesia tentang "${t}".\\nJenis: ${type}. Format: ${fmt}. Durasi: ${d}. Target: ${a}. Gaya narator: ${v}. Sudut utama: ${angle}.\\n\\nSTRUKTUR WAJIB:\\n1. Hook kuat 1-3 detik, relevan dan bukan clickbait palsu.\\n2. Bangun pertanyaan/konflik atau janji manfaat.\\n3. Isi dengan alur jelas, contoh konkret, dan transisi natural.\\n4. Berikan payoff yang menjawab hook.\\n5. CTA singkat dan tidak memaksa.\\n\\nSajikan tabel: Waktu | Narasi | Visual/B-roll | Teks layar | Audio/SFX. Sesuaikan jumlah kata dengan durasi. Gunakan bahasa lisan yang natural. Jangan mengarang data, sumber, kutipan, atau fakta; beri tanda [perlu verifikasi] untuk klaim yang belum pasti. Setelah naskah, berikan 3 alternatif hook, 3 judul, deskripsi singkat, dan 5-8 hashtag relevan.`)}
+function makeShort(){let t=val('shortTopic'),d=val('shortDuration'),s=val('shortStyle'),cta=val('shortCTA');if(!t){alert('Isi topik Shorts terlebih dahulu.');return}put('shortOut',`Buat naskah YouTube Shorts tentang "${t}" dengan durasi ${d}, gaya ${s}.\\n\\nBuat alur detik demi detik: 0-3 detik hook; bagian tengah berisi perkembangan yang padat; akhir memberikan payoff yang memuaskan. Sertakan narasi, visual vertikal 9:16, teks layar singkat, perubahan shot, dan saran musik/SFX bebas hak cipta. Gunakan kalimat pendek dan mudah diucapkan. Hindari jeda kosong, pengulangan, dan clickbait yang tidak dibayar. Akhiri dengan CTA: "${cta}". Tambahkan 3 judul alternatif dan caption.`)}
+function makePackage(){let t=val('packTopic'),k=val('packKeyword')||'sesuai topik',th=val('packThumb');if(!t){alert('Jelaskan isi video terlebih dahulu.');return}put('packageOut',`Berdasarkan isi video berikut: "${t}"\\nKata kunci utama: "${k}". Gaya thumbnail: ${th}.\\n\\nBuat paket publikasi YouTube: 5 judul yang menarik, jelas, dan tidak menyesatkan; deskripsi yang benar-benar mewakili isi; susunan kata kunci secara natural; 5-8 hashtag relevan; 3 konsep thumbnail (subjek, ekspresi/objek, komposisi, kontras, teks maksimal 2-4 kata); serta komentar tersemat untuk mengundang diskusi. Pastikan judul dan thumbnail menjanjikan hal yang benar-benar ada di video.`)}
+function makeCalendar(){let n=val('calNiche')||'konten campuran',f=val('calFrequency'),g=val('calGoal');put('calendarOut',`Buat kalender konten YouTube selama 4 minggu untuk niche "${n}". Target upload ${f} video per minggu. Prioritas: ${g}.\\n\\nBuat tabel hari/tanggal relatif, topik, format Shorts/video panjang, hook, manfaat untuk penonton, kebutuhan produksi dengan HP, dan CTA. Seimbangkan seri konten, eksperimen topik, dan konten evergreen. Tambahkan satu hari khusus untuk riset/produksi batch dan satu sesi evaluasi mingguan. Jadwal harus realistis untuk kreator individu.`)}
+function makeAudit(){let t=val('auditText'),g=val('auditGoal');if(!t){alert('Tempel naskah terlebih dahulu.');return}put('auditOut',`Bertindak sebagai editor YouTube yang fokus pada pengalaman penonton. Audit naskah berikut dengan prioritas "${g}".\\n\\nJangan mengubah fakta atau menambahkan klaim baru. Nilai: kekuatan hook, kejelasan janji video, alur, tempo, repetisi, transisi, payoff, CTA, dan peluang visual. Tunjukkan bagian yang berisiko membuat penonton pergi dengan mengutip potongan pendek naskah, jelaskan alasannya, lalu berikan revisi konkret. Akhiri dengan versi naskah yang diperbaiki dan daftar klaim yang perlu diverifikasi.\\n\\nNASKAH:\\n${t}`)}
+function getProjects(){try{return JSON.parse(localStorage.getItem('ytca_projects')||'[]')}catch(e){return []}}
+function saveOut(id,title){let content=$(id).textContent;if(!content||content.startsWith('Prompt ')){alert('Buat prompt terlebih dahulu.');return}let p=getProjects();p.unshift({id:Date.now(),title,content,date:new Date().toLocaleString('id-ID')});localStorage.setItem('ytca_projects',JSON.stringify(p));updateCounts();alert('Proyek disimpan di perangkat ini.')}
+function updateCounts(){$('countProjects').textContent=getProjects().length}
+function renderProjects(){let p=getProjects();$('projectList').innerHTML='';if(!p.length){$('projectList').innerHTML='<p class="muted">Belum ada proyek tersimpan.</p>';return}p.forEach(x=>{let d=document.createElement('div');d.className='item';let b=document.createElement('b');b.textContent=x.title;let sm=document.createElement('small');sm.className='small';sm.textContent=x.date;let pre=document.createElement('p');pre.textContent=x.content.slice(0,180)+'…';let row=document.createElement('div');row.className='actions';let c=document.createElement('button');c.className='secondary';c.textContent='Salin';c.onclick=()=>navigator.clipboard?.writeText(x.content).then(()=>alert('Disalin'));let del=document.createElement('button');del.className='danger';del.textContent='Hapus';del.onclick=()=>{if(confirm('Hapus proyek ini?')){localStorage.setItem('ytca_projects',JSON.stringify(getProjects().filter(y=>y.id!==x.id)));renderProjects();updateCounts()}};row.append(c,del);d.append(b,sm,pre,row);$('projectList').append(d)})}
+function exportProjects(){let blob=new Blob([JSON.stringify(getProjects(),null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='cadangan-youtube-creator.json';a.click();URL.revokeObjectURL(a.href)}
+function importProjects(e){let file=e.target.files[0];if(!file)return;let r=new FileReader();r.onload=()=>{try{let data=JSON.parse(r.result);if(!Array.isArray(data))throw Error();localStorage.setItem('ytca_projects',JSON.stringify(data.concat(getProjects())));renderProjects();updateCounts();alert('Cadangan berhasil diimpor.')}catch(err){alert('File cadangan tidak valid.')}};r.readAsText(file)}
+updateCounts();
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script>
+</body></html>

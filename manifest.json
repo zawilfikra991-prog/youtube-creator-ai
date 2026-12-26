@@ -1,0 +1,10 @@
+{
+  "name": "YouTube Creator AI 2.0",
+  "short_name": "YT Creator AI",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#101426",
+  "description": "Studio kreator YouTube untuk ide, naskah, Shorts, SEO, kalender, dan evaluasi.",
+  "icons": []
+}
